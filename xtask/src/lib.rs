@@ -379,7 +379,7 @@ pub const OS_BINDINGS: &[&str] = &[
 pub const FOREIGN_DECLARATIONS: &[(&str, &str, &str, &str)] = &[
     (
         "zbus",
-        "5.19.0",
+        "5.19.3",
         "src/fdo/peer.rs",
         "macOS gethostuuid, from the OS, supplies the D-Bus machine identifier",
     ),

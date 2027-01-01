@@ -756,7 +756,7 @@ criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): credential backend support and build-time helpers. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
 [[exemptions.zbus]]
-version = "5.19.0"
+version = "5.19.3"
 criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
@@ -766,7 +766,7 @@ criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): the default OS credential backends shared with Desktop. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
 [[exemptions.zbus_macros]]
-version = "5.19.0"
+version = "5.19.3"
 criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
@@ -780,8 +780,13 @@ version = "1.2.0"
 criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
+[[exemptions.zmij]]
+version = "1.0.23"
+criteria = "safe-to-run"
+notes = "Not audited yet (decision 0004): formats JSON numbers for serde_json, in xtask only; never shipped."
+
 [[exemptions.zvariant]]
-version = "5.15.1"
+version = "5.15.3"
 criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
@@ -791,6 +796,6 @@ criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
 
 [[exemptions.zvariant_utils]]
-version = "4.2.0"
+version = "4.2.2"
 criteria = "safe-to-deploy"
 notes = "Not audited yet (decision 0004): Secret Service D-Bus transport, serialization and supporting types. Resolved through keyring 4.2.0 with Desktop defaults; no matching audit or existing publisher coverage is available in the offline cache."
