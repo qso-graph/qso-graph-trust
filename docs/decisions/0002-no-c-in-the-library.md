@@ -201,7 +201,7 @@ and manifests. None carries C, C++ or assembly source files or a native-build de
 `zbus` and `uuid` are **not** OS bindings. A separate `FOREIGN_DECLARATIONS` list allows only a
 foreign-declaration finding in each of these individually read files at the exact version:
 
-- `zbus` 5.19.0, `src/fdo/peer.rs`: macOS's `gethostuuid` supplies the D-Bus machine ID.
+- `zbus` 5.19.3, `src/fdo/peer.rs`: macOS's `gethostuuid` supplies the D-Bus machine ID.
 - `uuid` 1.29.0, `src/rng.rs`: wasm-bindgen imports JavaScript `crypto.getRandomValues`.
 - `uuid` 1.29.0, `src/timestamp.rs`: wasm-bindgen imports JavaScript `Date.now`.
 

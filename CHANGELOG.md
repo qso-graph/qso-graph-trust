@@ -3,6 +3,18 @@
 All notable changes to QSO Graph Trust. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+
+- **On Linux, another program on your computer can no longer cut QG Trust off from the keyring.** `zbus`,
+  which QG Trust uses to reach it, is now 5.19.3, and `zvariant` 5.15.3 (RUSTSEC-2026-0724, -0740, -0741
+  and -0752). Earlier versions could also be made to use up memory. None of these faults reveals a key.
+
+### Changed
+
+- Development only: the repository's checks use `serde_json` 1.0.157 (RUSTSEC-2026-0649, -0650 and -0659).
+
 ## [0.2.3] - 2026-11-14
 
 ### Changed
