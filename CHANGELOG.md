@@ -5,6 +5,8 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.4] - 2027-01-01
+
 ### Security
 
 - **On Linux, another program on your computer can no longer cut QG Trust off from the keyring.** `zbus`,
